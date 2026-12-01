@@ -8,14 +8,22 @@ Independent AI systems builder and inventor based in Idaho. I explore practical 
 
 | Project | Stage | Focus |
 | --- | --- | --- |
-| Razor / TokenGuard | Independent development | Explore reuse of previously resolved queries and cost-aware routing to reduce redundant AI calls. |
+| [Razor / TokenGuard](projects/tokenguard.md) | Independent development | Explore reuse of previously resolved queries and cost-aware routing to reduce redundant AI calls. |
 | AI Voice Receptionist | Previously operated service | Conversational AI for business communications and workflow automation. |
-| MCP Opportunity Scout | Experimental project | Explore opportunities for Model Context Protocol integrations. |
+| [MCP Opportunity Scout](projects/mcp-opportunity-scout.md) | Experimental project | Explore opportunities for Model Context Protocol integrations. |
 | TenantRelay | Independent development | Property-management workflow automation. |
-| Ghost OS | Architecture concept | An AI-native operating environment centered on agent-driven workflows. |
+| [Ghost OS](projects/ghost-os.md) | Architecture concept | An AI-native operating environment centered on agent-driven workflows. |
 | Watchman | Product architecture concept | Privacy-first home AI, device oversight and family-oriented content controls. |
 | Mechanics Buddy | Prototype concept | AI-assisted equipment diagnostics and rugged field workflows. |
 | Deep Dive Agent | Research concept | Agent-assisted research and technical decision-making. |
+
+## Featured technical case studies
+
+- [TokenGuard / CacheWise](projects/tokenguard.md) — MCP-based response caching and Supabase PostgreSQL integration.
+- [MCP Opportunity Scout](projects/mcp-opportunity-scout.md) — registry analysis and structured opportunity research.
+- [Ghost OS](projects/ghost-os.md) — proposed agentic computing architecture.
+
+Each case study includes an architecture diagram, engineering considerations and next validation steps.
 
 ## Technical interests
 
