@@ -19,6 +19,8 @@ Independent AI systems builder and inventor based in Idaho. I explore practical 
 
 ## Featured technical case studies
 
+- [Infrastructure Resilience](projects/infrastructure-resilience.md) — same-day threat-informed security engineering, automated validation and monitoring.
+
 - [TokenGuard / CacheWise](projects/tokenguard.md) — MCP-based response caching and Supabase PostgreSQL integration.
 - [MCP Opportunity Scout](projects/mcp-opportunity-scout.md) — registry analysis and structured opportunity research.
 - [Ghost OS](projects/ghost-os.md) — proposed agentic computing architecture.
