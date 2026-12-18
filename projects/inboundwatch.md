@@ -1,6 +1,6 @@
 # InboundWatch | Engineering log
 
-[Agentic Idaho portfolio](../README.md) · Windows firewall monitoring · Prototype v0.1
+[Agentic Idaho portfolio](../README.md) · Windows firewall monitoring · Prototype v0.2
 
 InboundWatch reads new Windows Firewall records locally and flags activity for human review. The prototype leaves enforcement to Windows. It does not inspect packet contents or send telemetry to a remote service.
 
@@ -11,6 +11,14 @@ flowchart TD
     B --> D["Evaluate activity patterns"]
     D --> E["Local review alerts"]
 ```
+
+## 2026-12-17 | v0.2 event classification and review
+
+The monitor now compares receive records with local interface addresses and flags records that list a local source. It keeps those records available for review. Drop alerts use firewall timestamps and show counts by destination, protocol and port. A read-only tool reconstructs earlier alerts from retained local records.
+
+**Offline validation.** All 25 tests passed from the extracted package. New cases covered delayed batches, mixed services, address changes in representation, missing address context and reconstruction across rotated files.
+
+**Open questions.** Live Windows verification of v0.2 is pending. Earlier logs lack processing timestamps, so a reconstruction may differ from the original count. The cause of the initial drops remains unresolved.
 
 ## 2026-12-17 | First live validation
 
