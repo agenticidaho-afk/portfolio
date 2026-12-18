@@ -15,6 +15,7 @@ Independent AI systems builder and inventor based in Idaho. I explore practical 
 | AI Voice Receptionist | Previously operated service | Conversational AI for business communications and workflow automation. |
 | [MCP Opportunity Scout](projects/mcp-opportunity-scout.md) | Experimental project | Explore opportunities for Model Context Protocol integrations. |
 | TenantRelay | Independent development | Property-management workflow automation. |
+| [Federal Sovereign OS](projects/federal-sovereign-os.md) | Architecture proposal | Government-owned computing ecosystem, open standards and vendor independence. |
 | [Ghost OS](projects/ghost-os.md) | Architecture concept | An AI-native operating environment centered on agent-driven workflows. |
 | Watchman | Product architecture concept | Privacy-first home AI, device oversight and family-oriented content controls. |
 | Mechanics Buddy | Prototype concept | AI-assisted equipment diagnostics and rugged field workflows. |
