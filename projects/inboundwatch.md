@@ -1,6 +1,6 @@
 # InboundWatch | Engineering log
 
-[Agentic Idaho portfolio](../README.md) · Windows firewall monitoring · Prototype v0.2
+[Agentic Idaho portfolio](../README.md) · Windows firewall monitoring · Prototype v0.3
 
 InboundWatch reads new Windows Firewall records locally and flags activity for human review. The prototype leaves enforcement to Windows. It does not inspect packet contents or send telemetry to a remote service.
 
@@ -11,6 +11,16 @@ flowchart TD
     B --> D["Evaluate activity patterns"]
     D --> E["Local review alerts"]
 ```
+
+## 2026-12-17 | v0.3 unattended response prototype
+
+The local console adds antivirus health checks, scan controls and a snapshot of established TCP connections by process. A separate background component supports a rehearsal before an operator can opt into network containment. Traffic volume alone cannot trigger isolation.
+
+**Design decision.** Keep traffic review separate from enforcement. An operator can stop the background check without undoing isolation. Local recovery instructions remain available offline.
+
+**Validation.** All 38 automated checks passed from the extracted package on Linux, including Python replay tests and PowerShell 7 tests with simulated Windows providers. Coverage includes partial failure, task configuration and recovery that preserves unrelated rules. No live Windows containment result is claimed.
+
+**Next validation.** Verify task execution across lock and reboot, test the network effect in a disposable Windows environment, and verify local recovery.
 
 ## 2026-12-17 | v0.2 event classification and review
 
