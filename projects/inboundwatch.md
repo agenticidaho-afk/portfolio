@@ -1,6 +1,6 @@
 # InboundWatch | Engineering log
 
-[Agentic Idaho portfolio](../README.md) · Windows firewall monitoring · Preview v0.6
+[Agentic Idaho portfolio](../README.md) · Windows firewall monitoring · Preview v0.6.1
 
 InboundWatch reads new Windows Firewall records locally and flags activity for human review. Desktop review and optional unattended containment run separately. The monitor reads metadata without inspecting packet contents. External notifications and availability checks are optional and off by default.
 
@@ -11,6 +11,10 @@ flowchart TD
     B --> D["Evaluate activity patterns"]
     D --> E["Local review alerts"]
 ```
+
+## 2026-12-17 | v0.6.1 package verification
+
+The launcher now resolves the checksum manifest from its own folder and distinguishes incomplete extraction from Python setup errors. PowerShell 7 tests on Linux accepted an intact extraction from an unrelated working directory and rejected modified files, missing files and a missing manifest. Windows launch validation remains pending.
 
 ## 2026-12-17 | v0.6 integrated preview
 
