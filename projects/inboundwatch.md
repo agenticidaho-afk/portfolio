@@ -1,8 +1,8 @@
 # InboundWatch | Engineering log
 
-[Agentic Idaho portfolio](../README.md) · Windows firewall monitoring · Prototype v0.3
+[Agentic Idaho portfolio](../README.md) · Windows firewall monitoring · Preview v0.6
 
-InboundWatch reads new Windows Firewall records locally and flags activity for human review. The prototype leaves enforcement to Windows. It does not inspect packet contents or send telemetry to a remote service.
+InboundWatch reads new Windows Firewall records locally and flags activity for human review. Desktop review and optional unattended containment run separately. The monitor reads metadata without inspecting packet contents. External notifications and availability checks are optional and off by default.
 
 ```mermaid
 flowchart TD
@@ -11,6 +11,14 @@ flowchart TD
     B --> D["Evaluate activity patterns"]
     D --> E["Local review alerts"]
 ```
+
+## 2026-12-17 | v0.6 integrated preview
+
+The desktop dashboard brings together firewall history, connection snapshots, system changes and file integrity checks. A local statistical model highlights unusual activity for review. The model has no authority to disconnect a device. Separate operator controls support rehearsal and local recovery.
+
+**Privacy and reliability.** An optional encrypted notification carries a generic alert. An independent missed-check service can signal loss of contact when the endpoint cannot report. Neither channel accepts remote commands. A missed check can also indicate ordinary downtime.
+
+**Validation.** All 68 tests passed on Linux from an extracted package using Python and PowerShell 7. Simulated providers covered alert failures, dashboard data flow, guard decisions and recovery. An independent implementation decrypted and authenticated four synthetic message types. Windows integration, native desktop rendering, live mobile delivery, isolation effectiveness and recovery on hardware remain unverified. This is an unsigned preview.
 
 ## 2026-12-17 | v0.3 unattended response prototype
 
