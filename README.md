@@ -8,6 +8,7 @@ Independent AI systems builder and inventor based in Idaho. I explore practical 
 
 | Project | Stage | Focus |
 | --- | --- | --- |
+| [InboundWatch](projects/inboundwatch.md) | Tested prototype | Local Windows firewall monitoring and alert review. |
 | [Project Sovereign](projects/sovereign.md) | Active prototype development | Privacy-oriented local AI and practical computing on existing hardware. |
 | [Local AI Reliability Research](projects/sovereign.md#local-ai-reliability-research) | Active research; validation pending | Improving correctness and reliability of compact AI systems for technical tasks. |
 | [Razor / TokenGuard](projects/tokenguard.md) | Independent development | Explore reuse of previously resolved queries and cost-aware routing to reduce redundant AI calls. |
