@@ -1,0 +1,37 @@
+# InboundWatch | Engineering log
+
+[Agentic Idaho portfolio](../README.md) · Windows firewall monitoring · Prototype v0.1
+
+InboundWatch reads new Windows Firewall records locally and flags activity for human review. The prototype leaves enforcement to Windows. It does not inspect packet contents or send telemetry to a remote service.
+
+```mermaid
+flowchart TD
+    A["Windows Firewall log"] --> B["Parse new records"]
+    B --> C["Local event history"]
+    B --> D["Evaluate activity patterns"]
+    D --> E["Local review alerts"]
+```
+
+## 2026-12-17 | First live validation
+
+**Question.** Can a local monitor capture allowed and dropped traffic and give an operator enough context to interpret an alert?
+
+| Check | Result |
+| --- | --- |
+| Offline replay and file handling | All 12 automated tests passed. Coverage included IPv6, partial records, log rotation, time windows and alert suppression. |
+| Live Windows session | The monitor read both allowed and dropped records and raised a review alert. |
+| Alert interpretation | The triggering record listed the monitored host as the source and a configured DNS resolver as the destination. The cause of the drops remains unresolved. |
+
+### What the alert taught us
+
+The prototype groups drops by source and measures time as records are processed. A batch of delayed records can look like a burst. The last record in a group does not establish that every drop involved the same service. The live test demonstrated alert generation. It did not establish an intrusion or validate detection accuracy.
+
+### Next validation steps
+
+- Compare the firewall direction field with local interface addresses. Flag disagreements for review.
+- Replay delayed batches using event timestamps and compare results with real-time delivery.
+- Test mixed destinations and services. Show a breakdown of the records behind each alert.
+
+## Documentation practice
+
+Add dated entries for meaningful changes, evidence, limitations and open questions. Keep raw logs, screenshots, device identifiers, network addresses, local paths, operational settings and implementation files out of this public log.
